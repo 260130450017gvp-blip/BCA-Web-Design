@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    <title>Contact Us</title>
+</head>
+
+<body>
+
+    <h1>Contact Us Form</h1>
+
+    <form>
+
+        <!-- Name -->
+        <label for="name">Name:</label>
+        <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your name"
+            pattern="[A-Za-z ]+"
+            required>
+        <br><br>
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email address"
+            required>
+        <br><br>
+
+        <!-- Mobile Number -->
+        <label for="mobile">Mobile Number:</label>
+        <input
+            type="tel"
+            id="mobile"
+            name="mobile"
+            placeholder="Enter 10-digit mobile number"
+            pattern="[0-9]{10}"
+            required>
+        <br><br>
+
+        <!-- Subject -->
+        <label for="subject">Subject:</label>
+        <input
+            type="text"
+            id="subject"
+            name="subject"
+            placeholder="Enter subject"
+            required>
+        <br><br>
+
+        <!-- Message -->
+        <label for="message">Message:</label>
+        <br>
+        <textarea
+            id="message"
+            name="message"
+            rows="5"
+            cols="40"
+            placeholder="Enter your message"
+            required></textarea>
+        <br><br>
+
+        <!-- Buttons -->
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <h2>Importance of HTML5 Form Validation</h2>
+
+    <p>
+        HTML5 form validation helps ensure that users enter correct and
+        complete information before submitting a form. It improves data
+        quality, reduces errors, and provides a better user experience.
+    </p>
+
+</body>
+
+</html>
