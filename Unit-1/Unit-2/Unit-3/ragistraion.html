@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+
+    <form id="registrationForm">
+        <label>Name:</label>
+        <input type="text" id="name" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" id="email" required>
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" id="phone" required
+               pattern="[0-9]{10}"
+               title="Enter a 10-digit phone number">
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <h3 id="message"></h3>
+
+    <script>
+        document.getElementById("registrationForm")
+            .addEventListener("submit", function(event) {
+                event.preventDefault();
+
+                let name = document.getElementById("name").value.trim();
+                let email = document.getElementById("email").value.trim();
+                let phone = document.getElementById("phone").value.trim();
+
+                let emailPattern =
+                    /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+                if (name === "") {
+                    document.getElementById("message").innerHTML =
+                        "Error: Name cannot be empty.";
+                } else if (!emailPattern.test(email)) {
+                    document.getElementById("message").innerHTML =
+                        "Error: Please enter a valid email address.";
+                } else if (!/^[0-9]{10}$/.test(phone)) {
+                    document.getElementById("message").innerHTML =
+                        "Error: Enter a valid 10-digit phone number.";
+                } else {
+                    document.getElementById("message").innerHTML =
+                        "Registration successful!";
+                }
+            });
+    </script>
+</body>
+</html>

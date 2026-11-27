@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+</head>
+<body>
+    <h1 id="welcome"></h1>
+
+    <h2>My Portfolio</h2>
+    <p id="details">Click the button to see my details.</p>
+
+    <button onclick="showDetails()">Show My Details</button>
+
+    <script>
+        
+        document.getElementById("welcome").innerHTML =
+            "Welcome to My Portfolio!";
+
+        // Declare variables
+        const name = "jsnki";
+        let age = 20;
+        const course = "BCA";
+
+        
+        function showDetails() {
+            document.getElementById("details").innerHTML =
+                "Name: " + name + "<br>" +
+                "Age: " + age + "<br>" +
+                "Course: " + course;
+        }
+    </script>
+</body>
+</html>

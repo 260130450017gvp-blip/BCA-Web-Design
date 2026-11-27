@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiplication Table</title>
+</head>
+<body>
+    <h1>Multiplication Table Generator</h1>
+
+    <label>Enter a Number:</label>
+    <input type="number" id="number" required>
+
+    <button onclick="generateTable()">Generate Table</button>
+
+    <h2>Multiplication Table</h2>
+    <div id="table"></div>
+
+    <script>
+        function generateTable() {
+            let num = document.getElementById("number").value;
+            let output = "";
+
+            if (num.trim() === "") {
+                document.getElementById("table").innerHTML =
+                    "Please enter a number.";
+                return;
+            }
+
+            num = Number(num);
+
+            for (let i = 1; i <= 10; i++) {
+                output += num + " × " + i + " = " +
+                          (num * i) + "<br>";
+            }
+
+            document.getElementById("table").innerHTML = output;
+        }
+    </script>
+</body>
+</html>
